@@ -1,0 +1,48 @@
+# Java
+backend/target/
+backend/.classpath
+backend/.project
+backend/.settings/
+backend/.idea/
+*.iml
+
+# Node
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env*.local
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Environment
+.env
+.env.local
+
+# MongoDB
+mongodb/data/
+mongodb/*.tgz
+mongodb/mongodb-server/
+
+# Sensitive files
+*.pem
+*.key
+*.p12
+*.jks
+
+# Deployment artifacts
+*.jar
+!backend/target/*.jar
